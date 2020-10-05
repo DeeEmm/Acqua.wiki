@@ -1,5 +1,3 @@
-Welcome to the Acqua wiki!
-
 ## What is Acqua?
 
 The Acqua project is a data acquisition and processing system based on the Raspberry Pi and Arduino nano.
