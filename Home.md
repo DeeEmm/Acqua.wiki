@@ -15,7 +15,7 @@ The Acqua project is a data acquisition and processing system based on the Raspb
 
 ## What is it used for?
 
-The original idea for the project was in the context of an automated aquarium controller, but by using generalised descriptors the program can be used as a datalogger or simple programmable controller for any system requiring automation. This includes systems like irrigation, aquariums, aquaponics, motorsport, experimental systems, in fact anywhere where a simple user programmable datalog / control system is required. 
+The original idea for the project was in the context of an automated aquarium controller, but by using generalised descriptors the program can be used as a datalogger or simple programmable controller for any system requiring automation. This includes systems like home automation, irrigation, aquariums, aquaponics, motorsport, experimental systems, in fact anywhere where a simple user programmable datalog / control system is required. 
 
 The extensibility of the system allows quick integration of any kind of device and includes wide capabilities as standard. This can make for quick *in-the-field* deployment where required.
 
