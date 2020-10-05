@@ -51,7 +51,9 @@ A collection of functional nano nodes is maintained here in the repository so th
 
 ## Can I make a donation?
 
-Whilst many other projects seems to be fuelled by donations I'm fuelled by the challenge and the love of coding. If you find Acqua to be of use, please pay-it-forwards with a random act of kindness.
+Whilst many other projects seems to be fuelled by donations I'm fuelled by the challenge and the love of coding. 
+
+If you find Acqua to be of use, please pay-it-forwards with a random act of kindness.
 
 ## Project contacts
 
