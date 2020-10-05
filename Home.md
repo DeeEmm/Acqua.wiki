@@ -35,7 +35,7 @@ The Acqua system provides a web application interface that can act as a permanen
 
 I2C is a localised control network designed for communication between system components. 'System' in this context really means communication between components in the same device (originally devised to be on the same PCB). I2C is easy and simple to implement as it is only a two wire system, which allows devices(nodes) to be easily added to the system as the only requirement is that they each have a unique address. This is easily achievable by the end user and to some extent makes the system plug-and-play, which then makes the system very accessible. 
 
-We have surmised that in most cases nodes will be installed locally to the Acqua controller as their primary role is simply to act as an interface between the field device and controller. Where sensors are mounted further away it may be possible for longer connections between the sensor and node instead of between the node and controller. In cases where this is not feasible, longer transmission distances are easily achieved by using an RS485 converter. RS485 converters are a cheap non-configurable device, again making setup plug-and-play.
+We have surmised that in most cases nodes will be installed locally to the Acqua controller as their primary role is simply to act as an interface between the field device and controller. Where sensors are mounted further away it may be possible for longer connections between the sensor and node instead of between the node and controller. In cases where this is not feasible, longer transmission distances are easily achieved by using a RS485 converter. RS485 converters are a cheap non-configurable device, again making setup plug-and-play.
 
 ## I'm sold. When will it be ready
 
@@ -48,6 +48,10 @@ If you want to contribute you can either get involved in the main Acqua controll
 Node development is simply integrating our API code into the nano and joining it to whatever function the nano is performing. You can easily do this to existing nano libraries, or write your own from scratch. You can find an outline of the node API on the Node API page. This document explains the operation of the boilerplate node API code and how to integrate it into your nano project. 
 
 A collection of functional nano nodes is maintained here in the repository so that others can quickly download and deploy what they need. The node collection is also a good starting point for anyone who wants to understand how the Node API code is integrated. The BMPE280 Node is a good starting point as it integrates multiple data sources in one node.
+
+# Can I make a donation?
+
+Whilst many other projects seems to be fuelled by donations I'm fuelled by the challenge and the love of coding. If you find Acqua to be of use, please pay-it-forwards with a random act of kindness.
 
 ---
 
