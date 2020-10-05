@@ -5,7 +5,7 @@ The Acqua project is a data acquisition and processing system based on the Raspb
 ## How does it work?
 
 - The Raspberry Pi acts as the Acqua master controller.
-- The Arduino Nano's act as slave devices using the I2C network. 
+- The Arduino Nano(s) act as slave devices using the I2C network. 
 - The Acqua controller is accessible and controllable via a web application.
 - The Acqua controller acts as a data-logger and can perform both time and event based control functions.
 - The Acqua controller is user programmable via the web interface and will work autonomously once programmed.
