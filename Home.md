@@ -51,4 +51,7 @@ Node development is simply integrating our API code into the nano and joining it
 
 A collection of functional nano nodes is maintained here in the repository so that others can quickly download and deploy what they need. The node collection is also a good starting point for anyone who wants to understand how the Node API code is integrated. The BMPE280 Node is a good starting point as it integrates multiple data sources in one node.
 
+---
+
+
 If you need to get in touch, please feel free to email me at deeemm@deeemm.com
