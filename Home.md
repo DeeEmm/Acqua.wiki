@@ -31,13 +31,13 @@ Other simple control devices such as the Arduino are programmed and then deploye
 
 The Acqua system provides a web application interface that can act as a permanent control interface allowing on-the-fly changes to control criteria as well as real-time monitoring. 
 
-## Why use the I2C network? It is only capable of transmission distances less than 1 metre!
+## Why use the I2C network? It is only transmits less than 1 metre!
 
 I2C is a localised control network designed for communication between system components. 'System' in this context really means communication between components in the same device (originally devised to be on the same PCB). I2C is easy and simple to implement as it is only a two wire system, which allows devices(nodes) to be easily added to the system as the only requirement is that they each have a unique address. This is easily achievable by the end user and to some extent makes the system plug-and-play, which then makes the system very accessible. 
 
 We have surmised that in most cases nodes will be installed locally to the Acqua controller as their primary role is simply to act as an interface between the field device and controller. Where sensors are mounted further away it may be possible for longer connections between the sensor and node instead of between the node and controller. In cases where this is not feasible, longer transmission distances are easily achieved by using a RS485 converter. RS485 converters are a cheap non-configurable device, again making setup plug-and-play.
 
-## I'm sold. When will it be ready
+## I'm sold. When will it be ready?
 
 At the moment Acqua is at the very beginning of its development. An [Alpha-release](https://github.com/DeeEmm/Acqua/projects/1) project has been established with the goal of providing the basic working backbone that the beta project can then build upon. I am hoping to get the alpha project completed and be well into the beta development by the end of 2020. This may happen faster if other contributors get on board. This puts the initial release candidate somewhere in early to mid 2021.
 
