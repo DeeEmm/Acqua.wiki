@@ -57,6 +57,6 @@ If you find Acqua to be of use, please pay-it-forwards with a random act of kind
 
 ## Project contacts
 
-If you need to get in touch:
+If you need to get in touch:  
 You can email me at deeemm@deeemm.com  
 You can catch me on the Acqua Discord channel: [https://discord.gg/3kXX4f4](https://discord.gg/3kXX4f4)
